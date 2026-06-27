@@ -3,10 +3,37 @@
   "version": "1.0.0",
   "type": "module",
   "description": "Yxcel — Ask your Excel files anything, get answers + spreadsheets back.",
+  "main": "dist/index.js",
+  "bin": {
+    "yxcel": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Yuan-lai-ru-ci/Yxcel"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "excel",
+    "xlsx",
+    "spreadsheet",
+    "sqlite",
+    "ai",
+    "claude",
+    "data-analysis"
+  ],
+  "author": "Yuan-lai-ru-ci",
+  "license": "MIT",
   "scripts": {
     "dev": "tsx watch src/index.ts",
     "start": "tsx src/index.ts",
     "build": "tsc",
+    "prepublishOnly": "npm run build",
     "inspector": "npx @modelcontextprotocol/inspector tsx src/index.ts"
   },
   "dependencies": {
